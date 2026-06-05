@@ -1,0 +1,243 @@
+MemyBase Source Available License (MSAL) v1.0
+
+Copyright (c) 2026 Robson Martins
+
+All Rights Reserved.
+
+Repository:
+https://github.com/robsoncombr/memybase
+
+---
+
+1. DEFINITIONS
+
+"Software" means all source code, object code, documentation, configuration,
+examples, assets, scripts, workflows, schemas, APIs, specifications, designs,
+and associated materials contained within this repository.
+
+"Licensor" means Robson Martins.
+
+"User" means any individual, organization, company, institution, contractor,
+consultant, government entity, or other legal person using the Software.
+
+"Internal Use" means use solely for the User's own internal operations,
+development, testing, evaluation, research, education, learning, or personal
+purposes.
+
+"Commercial Service" means any service, product, platform, SaaS, PaaS, IaaS,
+API offering, managed service, hosting service, consulting service,
+subscription service, commercial support offering, or any activity deriving
+direct or indirect commercial value from the Software.
+
+---
+
+2. LICENSE GRANT
+
+Subject to the terms of this License, the Licensor grants the User a limited,
+non-exclusive, non-transferable, non-sublicensable, revocable license to:
+
+* Access the Software.
+* View the source code.
+* Download the Software.
+* Execute the Software.
+* Modify the Software.
+* Create derivative works of the Software.
+* Use the Software solely for Internal Use.
+
+No ownership rights are granted or transferred.
+
+---
+
+3. PERMITTED USES
+
+The following activities are permitted:
+
+* Personal use.
+* Educational use.
+* Research.
+* Evaluation.
+* Learning and experimentation.
+* Internal development.
+* Internal testing.
+* Internal business operations.
+* Internal tooling.
+* Internal automation.
+* Internal platforms used exclusively by the User.
+
+Organizations may use the Software internally in support of their business,
+provided that the Software itself is not offered, distributed, or made
+available to third parties.
+
+---
+
+4. RESTRICTIONS
+
+Without prior written authorization from the Licensor, the following activities
+are prohibited.
+
+4.1 COMMERCIAL DISTRIBUTION
+
+You may not:
+
+* Sell the Software.
+* License the Software.
+* Sublicense the Software.
+* Redistribute the Software.
+* Distribute modified versions of the Software.
+* Distribute derivative works of the Software.
+* Include the Software within a commercial offering.
+
+4.2 SaaS, HOSTING, AND MANAGED SERVICES
+
+You may not:
+
+* Offer the Software as a SaaS solution.
+* Offer the Software as a hosted platform.
+* Offer the Software as a managed service.
+* Offer the Software as an API service.
+* Operate the Software on behalf of third parties.
+* Provide Software functionality to customers or external users.
+* Make Software features available through a commercial service.
+
+4.3 COMPETING PRODUCTS AND SERVICES
+
+You may not use the Software, in whole or in part, to:
+
+* Create competing commercial products.
+* Create competing commercial services.
+* Create derivative commercial platforms.
+* Replicate or substantially reproduce the Licensor's commercial offerings.
+* Operate a business that provides substantially similar functionality using
+  the Software as a foundation.
+
+4.4 THIRD-PARTY SERVICE DELIVERY
+
+Consultants, contractors, agencies, system integrators, cloud providers,
+managed service providers, software vendors, hosting providers, and similar
+entities may not use the Software to provide services to third parties without
+a separate commercial agreement.
+
+---
+
+5. SOURCE AVAILABILITY
+
+The Software may be publicly accessible in source code form.
+
+Public availability of source code does not grant any rights beyond those
+expressly provided by this License.
+
+---
+
+6. MODIFICATIONS AND DERIVATIVE WORKS
+
+Users may modify the Software and create derivative works solely for Internal
+Use.
+
+Derivative works remain subject to this License.
+
+Derivative works may not be distributed, licensed, sold, hosted, published,
+or offered to third parties without written authorization from the Licensor.
+
+---
+
+7. CONTRIBUTIONS
+
+Unless otherwise agreed in writing, any contribution intentionally submitted to
+the project may be incorporated into the Software and distributed under this
+License.
+
+Contributors retain copyright to their contributions but grant the Licensor a
+perpetual, worldwide, irrevocable, royalty-free right to use, modify,
+distribute, sublicense, and relicense such contributions as part of the
+project.
+
+---
+
+8. INTELLECTUAL PROPERTY
+
+The Software is licensed, not sold.
+
+All copyrights, trademarks, patents, trade secrets, branding, names,
+documentation, know-how, goodwill, and other intellectual property rights
+remain the exclusive property of the Licensor.
+
+No trademark rights are granted under this License.
+
+The names "MemyBase", "MeMy", and associated project branding may not be used
+to endorse or promote derived products without written permission.
+
+---
+
+9. COMMERCIAL LICENSING
+
+Commercial licenses may be available separately.
+
+Organizations wishing to:
+
+* Offer the Software as a service;
+* Host the Software for customers;
+* Redistribute the Software;
+* Build commercial offerings from the Software;
+* Provide managed services using the Software;
+* White-label the Software;
+* Embed the Software within commercial products;
+
+must obtain a separate commercial license from the Licensor.
+
+---
+
+10. TERMINATION
+
+Any violation of this License immediately terminates all rights granted under
+it.
+
+Upon termination, the User must cease all use of the Software and destroy all
+copies under its control.
+
+Sections relating to intellectual property, warranties, liability limitations,
+and commercial restrictions shall survive termination.
+
+---
+
+11. WARRANTY DISCLAIMER
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR DISCLAIMS ALL
+WARRANTIES INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+NON-INFRINGEMENT, TITLE, AND ACCURACY.
+
+---
+
+12. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, LOSSES,
+LIABILITIES, OR OTHER COSTS ARISING FROM THE SOFTWARE OR ITS USE.
+
+THIS LIMITATION APPLIES WHETHER THE CLAIM IS BASED ON CONTRACT, TORT,
+NEGLIGENCE, STRICT LIABILITY, OR ANY OTHER LEGAL THEORY.
+
+---
+
+13. GOVERNING LAW
+
+This License shall be governed by and interpreted in accordance with the laws
+of the Federative Republic of Brazil.
+
+---
+
+14. ENTIRE AGREEMENT
+
+This License constitutes the entire agreement between the Licensor and the User
+regarding the Software and supersedes all prior understandings concerning the
+Software.
+
+---
+
+Copyright (c) 2026 Robson Martins
+
+Repository:
+https://github.com/robsoncombr/memybase
+
+All Rights Reserved.
